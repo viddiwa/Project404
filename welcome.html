@@ -3,54 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FFF9F0">
+  <meta name="theme-color" content="#0d0b09">
   <title>Pawpulse · ยินดีต้อนรับ</title>
   <meta name="description" content="ติดตามสุขภาพน้องหมาน้องแมวของคุณ ทั้งการนอน หัวใจ และกิจกรรมในแต่ละวัน">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="welcome.css">
 </head>
 <body>
   <main class="welcome">
-    <section class="hero">
-      <img
-        class="hero__img"
-        src="hero.jpg"
-        alt="ลูกสุนัขโกลเด้นรีทรีฟเวอร์นั่งข้างลูกแมวในทุ่งดอกเดซี่"
-        fetchpriority="high">
-      <a class="skip" href="index.html">ข้าม</a>
-    </section>
+    <img
+      class="welcome__img"
+      src="hero.jpg"
+      alt="ลูกสุนัขโกลเด้นรีทรีฟเวอร์นั่งข้างลูกแมวในทุ่งดอกเดซี่"
+      fetchpriority="high">
+    <div class="welcome__shade" aria-hidden="true"></div>
 
-    <section class="sheet" aria-labelledby="title">
-      <div class="dots" id="dots" aria-hidden="true">
-        <span class="dot is-active"></span>
-        <span class="dot"></span>
-        <span class="dot"></span>
-      </div>
+    <div class="brand">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="6" cy="10" r="1.8"/><circle cx="10" cy="5.5" r="1.8"/><circle cx="15" cy="5.5" r="1.8"/><circle cx="19" cy="10" r="1.8"/>
+        <path d="M12.5 11c-3 0-5.5 3-5.5 5.2 0 1.8 1.5 2.8 3 2.8 1 0 1.6-.4 2.5-.4s1.5.4 2.5.4c1.5 0 3-1 3-2.8C18 14 15.500 11 12.500 11z"/>
+      </svg>
+      <span>PAWPULSE</span>
+    </div>
 
-      <div class="slides" aria-live="polite">
-        <article class="slide is-active" data-slide="0">
-          <h1 id="title">ยินดีต้อนรับสู่ Pawpulse</h1>
-          <p>ติดตามสุขภาพน้องหมาน้องแมวของคุณ ทั้งการนอน หัวใจ และกิจกรรมในแต่ละวัน</p>
-        </article>
-        <article class="slide" data-slide="1">
-          <h2>ดูสุขภาพได้ในแวบเดียว</h2>
-          <p>ชั่วโมงนอน อัตราการเต้นของหัวใจ และกิจกรรมวันนี้ สรุปไว้ในหน้าเดียว</p>
-        </article>
-        <article class="slide" data-slide="2">
-          <h2>ดูการฟื้นตัวย้อนหลัง 7 วัน</h2>
-          <p>เห็นแนวโน้มของน้อง เพื่อสังเกตความเปลี่ยนแปลงได้เร็วขึ้น</p>
-        </article>
-      </div>
+    <section class="content">
+      <p class="chip">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+        นอน · หัวใจ · กิจกรรม
+      </p>
+
+      <h1>ใกล้ชิดน้องของคุณ<br><span>ทุกช่วงเวลา</span></h1>
+
+      <p class="sub">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.500S4 16 2.500 10.500A5.200 5.200 0 0 1 12 7a5.200 5.200 0 0 1 9.500 3.500C20 16 12 20.500 12 20.500z"/></svg>
+        <span>เพราะน้องคือครอบครัว ไม่ว่าจะอยู่ที่ไหน</span>
+      </p>
 
       <div class="actions">
-        <button class="btn btn--primary" id="next" type="button">ถัดไป</button>
-        <p class="note">ข้อมูลตัวอย่างเพื่อการสาธิต ไม่ใช่คำแนะนำทางสัตวแพทย์</p>
+        <!-- TODO: เปลี่ยน href เป็น login.html / signup.html เมื่อสร้างหน้าเหล่านั้นแล้ว -->
+        <a class="btn btn--orange" href="index.html">เข้าสู่ระบบ</a>
+        <a class="btn btn--green" href="index.html">สมัครสมาชิก</a>
       </div>
+
+      <p class="note">ข้อมูลตัวอย่างเพื่อการสาธิต ไม่ใช่คำแนะนำทางสัตวแพทย์</p>
     </section>
   </main>
-
-  <script src="script.js"></script>
 </body>
 </html>
