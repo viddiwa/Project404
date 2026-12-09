@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF9F0">
+  <title>Pawpulse · ยินดีต้อนรับ</title>
+  <meta name="description" content="ติดตามสุขภาพน้องหมาน้องแมวของคุณ ทั้งการนอน หัวใจ และกิจกรรมในแต่ละวัน">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="welcome">
+    <section class="hero">
+      <img
+        class="hero__img"
+        src="assets/hero.jpg"
+        alt="ลูกสุนัขโกลเด้นรีทรีฟเวอร์นั่งข้างลูกแมวในทุ่งดอกเดซี่"
+        fetchpriority="high">
+      <a class="skip" href="index.html">ข้าม</a>
+    </section>
+
+    <section class="sheet" aria-labelledby="title">
+      <div class="dots" id="dots" aria-hidden="true">
+        <span class="dot is-active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <div class="slides" aria-live="polite">
+        <article class="slide is-active" data-slide="0">
+          <h1 id="title">ยินดีต้อนรับสู่ Pawpulse</h1>
+          <p>ติดตามสุขภาพน้องหมาน้องแมวของคุณ ทั้งการนอน หัวใจ และกิจกรรมในแต่ละวัน</p>
+        </article>
+        <article class="slide" data-slide="1">
+          <h2>ดูสุขภาพได้ในแวบเดียว</h2>
+          <p>ชั่วโมงนอน อัตราการเต้นของหัวใจ และกิจกรรมวันนี้ สรุปไว้ในหน้าเดียว</p>
+        </article>
+        <article class="slide" data-slide="2">
+          <h2>ดูการฟื้นตัวย้อนหลัง 7 วัน</h2>
+          <p>เห็นแนวโน้มของน้อง เพื่อสังเกตความเปลี่ยนแปลงได้เร็วขึ้น</p>
+        </article>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn--primary" id="next" type="button">ถัดไป</button>
+        <p class="note">ข้อมูลตัวอย่างเพื่อการสาธิต ไม่ใช่คำแนะนำทางสัตวแพทย์</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
