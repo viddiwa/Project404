@@ -1,0 +1,33 @@
+  <section class="card sec prof-top" id="prof" aria-label="ข้อมูลสัตว์เลี้ยง">
+    <div class="prof">
+      <div class="pic" id="pic" role="img" aria-label="รูปสัตว์เลี้ยง"></div>
+      <div class="pmain">
+        <p class="pname" id="pName"></p>
+        <p class="psub" id="pSub"></p>
+        <span class="badge" id="badge"></span>
+      </div>
+    </div>
+    <div class="info" id="hInfo"></div>
+    <div class="row">
+      <button class="btn" id="photoBtn" type="button">เปลี่ยนรูป</button>
+      <input id="photoIn" type="file" accept="image/*" hidden>
+      <button class="btn" id="editBtn" type="button">แก้ไขข้อมูลสุขภาพ</button>
+    </div>
+    <p class="note" id="photoErr" role="alert" hidden></p>
+    <form id="hForm" hidden novalidate>
+      <fieldset class="field" style="margin-top:14px">
+        <legend>สุขภาพ</legend>
+        <label class="radio"><input type="radio" name="hs" value="healthy"> สุขภาพดี</label>
+        <label class="radio"><input type="radio" name="hs" value="chronic"> มีโรคประจำตัว</label>
+      </fieldset>
+      <div id="chronicBox">
+        <label class="field"><span>โรคประจำตัว</span><input id="fCond" type="text" maxlength="80" autocomplete="off" placeholder="เช่น โรคหัวใจ, ภูมิแพ้ผิวหนัง"></label>
+        <label class="field"><span>ยา / ข้อควรระวัง</span><textarea id="fNotes" rows="3" maxlength="300" placeholder="เช่น ยาหลังอาหารเช้า วันละ 1 เม็ด"></textarea></label>
+      </div>
+      <div class="row">
+        <button class="btn pri" type="submit">บันทึก</button>
+        <button class="btn" id="cancelBtn" type="button">ยกเลิก</button>
+      </div>
+    </form>
+  </section>
+
