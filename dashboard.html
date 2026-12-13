@@ -56,6 +56,65 @@ button:focus-visible{outline:2px solid var(--c);outline-offset:2px}
 .bars button[aria-pressed="true"] i{opacity:1;box-shadow:0 0 18px -2px var(--b)}
 .note{margin:16px 0 0;color:var(--mute);font-size:.76rem;text-align:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.ecg{stroke-dashoffset:0}}
+
+/* ===== เพิ่มใหม่: โปรไฟล์ / สุขภาพ / ปฏิทินวัคซีน / GPS ===== */
+.sec{margin-top:14px;padding:18px 16px}
+.sec h2{font-size:.95rem;margin:0 0 12px;font-weight:700}
+.prof{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.pic{width:72px;height:72px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;font-weight:700;color:#06100d;background:var(--c) center/cover no-repeat;box-shadow:0 0 18px -4px var(--c)}
+.pname{margin:0 0 6px;font-size:1.05rem;font-weight:700}
+.badge{display:inline-block;padding:2px 12px;border-radius:999px;font-size:.8rem;font-weight:500;color:var(--bc);border:1px solid var(--bc);background:rgba(255,255,255,.04)}
+.info p{margin:0 0 6px;font-size:.88rem;color:var(--mute);overflow-wrap:anywhere}
+.info b{color:var(--ink);font-weight:500}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--hi);background:transparent;color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.btn.pri{background:var(--c);color:#06100d;border-color:transparent;font-weight:700}
+.btn:focus-visible,.field input:focus-visible,.field textarea:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.field{display:block;margin:0 0 12px;padding:0;border:0}
+.field>span,.field legend{display:block;margin-bottom:6px;padding:0;font-size:.82rem;color:var(--mute)}
+.field input[type=text],.field textarea{width:100%;min-height:44px;padding:10px 14px;border-radius:14px;border:1px solid var(--hi);background:var(--s2);color:var(--ink);font:inherit;font-size:1rem}
+.radio{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-right:16px;font-size:.92rem}
+.radio input{width:20px;height:20px;accent-color:var(--c)}
+.cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.cal-h strong{font-size:.95rem}
+.nav-b{width:44px;height:44px;border-radius:12px;border:1px solid var(--hi);background:transparent;color:var(--ink);font-size:1.3rem;cursor:pointer}
+.dow,.cg{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}
+.dow span{padding:6px 0;font-size:.72rem;color:var(--mute)}
+.cc{position:relative;aspect-ratio:1;min-height:40px;display:grid;place-items:center;font-size:.86rem;border-radius:12px;border:0;padding:0;background:transparent;color:var(--ink);font-family:inherit;cursor:pointer}
+.cc:hover{background:rgba(255,255,255,.06)}
+.cc:focus-visible{outline:2px solid var(--c);outline-offset:-2px}
+.cc.t{box-shadow:inset 0 0 0 1px var(--c)}
+.cc.v{background:rgba(255,255,255,.08);font-weight:700}
+.cc.v::after{content:"";position:absolute;bottom:5px;width:5px;height:5px;border-radius:50%;background:var(--k,var(--mid))}
+.cc.blank{visibility:hidden}
+.vl{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+.vi{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:16px;background:var(--s2);box-shadow:inset 0 1px 0 var(--hi)}
+.vi p{margin:0;font-size:.92rem}
+.vi small{display:block;color:var(--mute);font-size:.78rem}
+.tag{flex:none;padding:3px 10px;border-radius:999px;font-size:.76rem;white-space:nowrap}
+.tag.late{background:rgba(255,106,85,.16);color:#ffb4a8}
+.tag.soon{background:rgba(242,184,75,.16);color:#ffd98a}
+.tag.ok{background:rgba(255,255,255,.07);color:var(--mute)}
+.map{overflow:hidden;border-radius:18px;box-shadow:0 0 0 1px var(--hi)}
+.map iframe{display:block;width:100%;height:280px;border:0}
+.gstat{margin:12px 0 2px;font-size:.92rem;font-weight:500}
+.gco{margin:0;font-size:.8rem;color:var(--mute)}
+.prof-top{margin:0 0 14px}
+.pmain{min-width:0}
+.psub{margin:0 0 8px;font-size:.84rem;color:var(--mute)}
+.sech{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.sech h2{margin:0}
+.sech .btn{min-height:40px;padding:0 14px}
+.evf{margin-bottom:16px;padding:14px;border-radius:18px;background:var(--s2);box-shadow:inset 0 1px 0 var(--hi)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field input[type=date],.field select{width:100%;min-height:44px;padding:8px 12px;border-radius:14px;border:1px solid var(--hi);background:var(--s1);color:var(--ink);font:inherit;font-size:.95rem;color-scheme:dark}
+.field select:focus-visible,.field input[type=date]:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.hint{margin:8px 0 0;font-size:.76rem;color:var(--mute);text-align:center}
+.vr{display:flex;flex-direction:column;align-items:flex-end;gap:0}
+.lk{min-height:44px;min-width:44px;padding:0 6px;border:0;background:none;color:var(--mute);font:inherit;font-size:.8rem;cursor:pointer}
+.lk:hover{color:var(--ink)}
+.lk:focus-visible{outline:2px solid var(--c);outline-offset:2px;border-radius:8px}
+.kd{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--k)}
 </style>
 </head>
 <body>
@@ -63,8 +122,41 @@ button:focus-visible{outline:2px solid var(--c);outline-offset:2px}
   <header><h1>Noname</h1><span class="date" id="date"></span></header>
   <div class="pets" id="pets" role="group" aria-label="เลือกสัตว์เลี้ยง"></div>
 
+  <section class="card sec prof-top" id="prof" aria-label="ข้อมูลสัตว์เลี้ยง">
+    <div class="prof">
+      <div class="pic" id="pic" role="img" aria-label="รูปสัตว์เลี้ยง"></div>
+      <div class="pmain">
+        <p class="pname" id="pName"></p>
+        <p class="psub" id="pSub"></p>
+        <span class="badge" id="badge"></span>
+      </div>
+    </div>
+    <div class="info" id="hInfo"></div>
+    <div class="row">
+      <button class="btn" id="photoBtn" type="button">เปลี่ยนรูป</button>
+      <input id="photoIn" type="file" accept="image/*" hidden>
+      <button class="btn" id="editBtn" type="button">แก้ไขข้อมูลสุขภาพ</button>
+    </div>
+    <p class="note" id="photoErr" role="alert" hidden></p>
+    <form id="hForm" hidden novalidate>
+      <fieldset class="field" style="margin-top:14px">
+        <legend>สุขภาพ</legend>
+        <label class="radio"><input type="radio" name="hs" value="healthy"> สุขภาพดี</label>
+        <label class="radio"><input type="radio" name="hs" value="chronic"> มีโรคประจำตัว</label>
+      </fieldset>
+      <div id="chronicBox">
+        <label class="field"><span>โรคประจำตัว</span><input id="fCond" type="text" maxlength="80" autocomplete="off" placeholder="เช่น โรคหัวใจ, ภูมิแพ้ผิวหนัง"></label>
+        <label class="field"><span>ยา / ข้อควรระวัง</span><textarea id="fNotes" rows="3" maxlength="300" placeholder="เช่น ยาหลังอาหารเช้า วันละ 1 เม็ด"></textarea></label>
+      </div>
+      <div class="row">
+        <button class="btn pri" type="submit">บันทึก</button>
+        <button class="btn" id="cancelBtn" type="button">ยกเลิก</button>
+      </div>
+    </form>
+  </section>
+
+
   <section class="card hero" aria-live="polite">
-    <div class="who"><div class="av" id="av"></div><span id="species"></span></div>
     <div class="ring">
       <svg viewBox="0 0 200 200">
         <circle class="ticks" cx="100" cy="100" r="98"/>
@@ -88,14 +180,63 @@ button:focus-visible{outline:2px solid var(--c);outline-offset:2px}
     <h2>การฟื้นตัว 7 วันล่าสุด</h2>
     <div class="bars" id="bars"></div>
   </section>
+  <section class="card sec" aria-label="ปฏิทิน">
+    <div class="sech">
+      <h2>ปฏิทินนัดหมาย</h2>
+      <button class="btn pri" id="evAdd" type="button">+ เพิ่มนัด</button>
+    </div>
+
+    <form id="evForm" class="evf" hidden novalidate>
+      <label class="field"><span>รายการ</span><input id="evTitle" type="text" maxlength="60" autocomplete="off" placeholder="เช่น ฉีดวัคซีนพิษสุนัขบ้า, พาไปตรวจเลือด"></label>
+      <div class="two">
+        <label class="field"><span>วันที่</span><input id="evDate" type="date"></label>
+        <label class="field"><span>ประเภท</span>
+          <select id="evKind">
+            <option value="vac">วัคซีน</option>
+            <option value="vet">นัดหมอ</option>
+            <option value="med">ยา / อาหาร</option>
+            <option value="oth">อื่นๆ</option>
+          </select>
+        </label>
+      </div>
+      <p class="note" id="evErr" role="alert" hidden style="color:#ffb4a8;margin:0 0 10px"></p>
+      <div class="row" style="margin-top:0">
+        <button class="btn pri" type="submit">บันทึก</button>
+        <button class="btn" id="evCancel" type="button">ยกเลิก</button>
+        <button class="btn" id="evDel" type="button" hidden style="color:#ffb4a8">ลบ</button>
+      </div>
+    </form>
+
+    <div class="cal-h">
+      <button class="nav-b" id="calPrev" type="button" aria-label="เดือนก่อนหน้า">‹</button>
+      <strong id="calT"></strong>
+      <button class="nav-b" id="calNext" type="button" aria-label="เดือนถัดไป">›</button>
+    </div>
+    <div class="dow" aria-hidden="true"><span>อา</span><span>จ</span><span>อ</span><span>พ</span><span>พฤ</span><span>ศ</span><span>ส</span></div>
+    <div class="cg" id="calG"></div>
+    <p class="hint">แตะวันที่เพื่อเพิ่มนัดในวันนั้น</p>
+    <ul class="vl" id="vacL"></ul>
+    <p class="note">วันที่เริ่มต้นเป็นข้อมูลที่สุ่มขึ้นเพื่อสาธิต แก้ไขหรือลบได้ กรุณาสอบถามสัตวแพทย์เพื่อกำหนดการจริง</p>
+  </section>
+
+  <section class="card sec" aria-label="ตำแหน่ง GPS">
+    <h2>ตำแหน่ง GPS</h2>
+    <div class="map"><iframe id="mapF" title="แผนที่ตำแหน่งสัตว์เลี้ยง" loading="lazy"></iframe></div>
+    <p class="gstat" id="gStat"></p>
+    <p class="gco" id="gCo"></p>
+    <div class="row">
+      <button class="btn pri" id="gBtn" type="button">อัปเดตตำแหน่ง</button>
+      <a class="btn" id="gOpen" href="#" target="_blank" rel="noopener">เปิดใน OpenStreetMap</a>
+    </div>
+    <p class="note">เวอร์ชันสาธิต: ใช้ตำแหน่งของอุปกรณ์นี้แทนตำแหน่งปลอกคอ GPS (ต้องกดอนุญาตการเข้าถึงตำแหน่ง) ถ้ายังไม่ได้อนุญาตจะแสดงกรุงเทพฯ</p>
+  </section>
   <p class="note">ข้อมูลตัวอย่างเพื่อการสาธิต ไม่ใช่คำแนะนำทางสัตวแพทย์</p>
 </main>
 
 <script>
 var PETS=[
  {n:"น้องมุก",t:"สุนัข",sp:"โกลเด้น รีทรีฟเวอร์ · 4 ปี",max:12,hr:[62,71,48,83,76,55,81],sl:[7.4,8.1,6.2,9.0,8.4,6.8,8.8],st:[64,38,81,22,45,72,30],r:[58,64,60,57,63,59,56]},
- {n:"โอบอ้วน",t:"แมว",sp:"บริติช ชอร์ตแฮร์ · 18 ปี",max:16,hr:[88,79,91,66,58,74,85],sl:[13.2,14.0,13.5,12.1,10.8,12.9,14.1],st:[18,12,16,30,41,26,14],r:[142,138,140,146,150,141,139]},
- {n:"เอไอ",t:"สุนัข",sp:"บางแก้ว · 127 ปี",max:5,hr:[54,63,70,45,39,60,68],sl:[3.1,3.4,3.6,2.7,2.5,3.3,3.5],st:[78,60,44,88,92,58,50],r:[34,35,34,37,38,35,34]}
+ {n:"โอบอ้วน",t:"แมว",sp:"บริติช ชอร์ตแฮร์ · 18 ปี",max:16,hr:[88,79,91,66,58,74,85],sl:[13.2,14.0,13.5,12.1,10.8,12.9,14.1],st:[18,12,16,30,41,26,14],r:[142,138,140,146,150,141,139]}
 ];
 var D=["พฤ","ศ","ส","อา","จ","อ","พ"],cur=0,day=6;
 function lv(v){return v>=67?{c:"var(--good)",s:"จำนวนก้าว",t:"เดินกันมาตั้งไกล แต่ทำได้แค่เดินมาส่ง"}:v>=34?{c:"var(--mid)",s:"ฟื้นตัวปานกลาง",t:"เดินเล่นเบา ๆ และให้พักเพิ่มอีกหน่อย"}:{c:"var(--bad)",s:"ควรพัก",t:"งดกิจกรรมหนัก ให้ดื่มน้ำและนอนพัก"}}
@@ -105,8 +246,6 @@ function render(){
  document.documentElement.style.setProperty("--c",L.c);
  $("score").textContent=v;
  $("arc").style.strokeDashoffset=515.2*(1-v/100);
- $("av").textContent=p.n.charAt(0);
- $("species").textContent=p.n+" · "+p.sp;
  $("state").textContent=L.s;$("tip").textContent=L.t;
  $("dayLabel").textContent=day==6?"วันนี้":"วัน"+D[day];
  $("sleep").textContent=p.sl[day];$("hr").textContent=p.r[day];$("strain").textContent=p.st[day];
@@ -120,9 +259,175 @@ function render(){
   b.onclick=function(){day=i;render()};bars.appendChild(b);
  });
  Array.prototype.forEach.call($("pets").children,function(b,i){b.setAttribute("aria-pressed",i==cur)});
+ renderExtras();
 }
 PETS.forEach(function(p,i){var b=document.createElement("button");b.textContent=p.t;b.onclick=function(){cur=i;day=6;render()};$("pets").appendChild(b)});
 $("date").textContent=new Date().toLocaleDateString("th-TH",{day:"numeric",month:"short"});
+/* ===== เพิ่มใหม่: โปรไฟล์ / สุขภาพ / ปฏิทินนัดหมาย (แก้ไขได้) / GPS (เก็บข้อมูลใน localStorage) ===== */
+var XKEY="pawpulse.dash.v1",X=[],calV=new Date(),gpos=null,gKey="",lastCur=-1,editEv=null;
+calV.setDate(1);
+var MON=["มกราคม","กุมภาพันธ์","มีนาคม","เมษายน","พฤษภาคม","มิถุนายน","กรกฎาคม","สิงหาคม","กันยายน","ตุลาคม","พฤศจิกายน","ธันวาคม"];
+var VAC={"สุนัข":["วัคซีนรวมสุนัข","วัคซีนพิษสุนัขบ้า","ป้องกันพยาธิหนอนหัวใจ"],"แมว":["วัคซีนรวมแมว","วัคซีนพิษสุนัขบ้า","วัคซีนลิวคีเมียแมว"]};
+var KIND={vac:"วัคซีน",vet:"นัดหมอ",med:"ยา/อาหาร",oth:"อื่นๆ"};
+var KCOL={vac:"var(--mid)",vet:"#6ea8ff",med:"var(--good)",oth:"var(--mute)"};
+function d0(d){return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
+function rnd(a,b){return Math.floor(Math.random()*(b-a+1))+a}
+function uid(){return "e"+Date.now().toString(36)+Math.random().toString(36).slice(2,6)}
+function mkVac(t){var now=d0(new Date());return (VAC[t]||VAC["สุนัข"]).map(function(n){var d=new Date(now);d.setDate(d.getDate()+rnd(-20,60));return {id:uid(),n:n,d:d.getTime(),k:"vac"}})}
+function pad(n){return (n<10?"0":"")+n}
+function toIn(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
+function fromIn(v){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(v);if(!m)return null;var d=new Date(+m[1],+m[2]-1,+m[3]);return isNaN(d)?null:d}
+function saveX(){try{localStorage.setItem(XKEY,JSON.stringify(X))}catch(e){var el=$("photoErr");el.textContent="บันทึกไม่สำเร็จ พื้นที่เก็บข้อมูลของเบราว์เซอร์อาจเต็ม";el.hidden=false}}
+function loadX(){
+ try{X=JSON.parse(localStorage.getItem(XKEY))||[]}catch(e){X=[]}
+ var ch=false;
+ PETS.forEach(function(p,i){
+  if(!X[i]){X[i]={photo:null,h:i==1?"chronic":"healthy",cond:i==1?"โรคไต (ตัวอย่าง)":"",notes:i==1?"อาหารเฉพาะโรคไต ตรวจเลือดทุก 3 เดือน":"",vac:mkVac(p.t)};ch=true}
+  X[i].vac.forEach(function(v){if(!v.id){v.id=uid();ch=true}if(!v.k){v.k="vac";ch=true}});
+ });
+ if(ch)saveX();
+}
+function mk(tag,txt,cls){var e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e}
+
+/* ---------- โปรไฟล์ + สุขภาพ ---------- */
+function renderProfile(){
+ var p=PETS[cur],x=X[cur],chronic=x.h==="chronic",pic=$("pic");
+ pic.textContent=x.photo?"":p.n.charAt(0);
+ pic.style.background=x.photo?"var(--c) url("+x.photo+") center/cover no-repeat":"";
+ $("pName").textContent=p.n;
+ $("pSub").textContent=p.t+" · "+p.sp;
+ var b=$("badge");b.textContent=chronic?"มีโรคประจำตัว":"สุขภาพดี";
+ b.style.setProperty("--bc",chronic?"var(--mid)":"var(--good)");
+ var info=$("hInfo");info.innerHTML="";
+ if(chronic){
+  var a=mk("p");a.appendChild(mk("b","โรคประจำตัว: "));a.appendChild(document.createTextNode(x.cond||"ไม่ระบุ"));info.appendChild(a);
+  if(x.notes){var n=mk("p");n.appendChild(mk("b","ยา/ข้อควรระวัง: "));n.appendChild(document.createTextNode(x.notes));info.appendChild(n)}
+ }
+}
+function closeHForm(){$("hForm").hidden=true;$("editBtn").hidden=false}
+
+/* ---------- ปฏิทิน (เพิ่ม/แก้ไข/ลบ นัดได้) ---------- */
+function openEv(id,date){
+ var x=X[cur],ev=null;
+ if(id)x.vac.forEach(function(v){if(v.id===id)ev=v});
+ editEv=ev?ev.id:null;
+ $("evTitle").value=ev?ev.n:"";
+ $("evDate").value=toIn(ev?new Date(ev.d):(date||d0(new Date())));
+ $("evKind").value=ev?ev.k:"vet";
+ $("evDel").hidden=!ev;$("evErr").hidden=true;
+ $("evForm").hidden=false;
+ $("evForm").scrollIntoView({block:"nearest",behavior:"smooth"});
+ $("evTitle").focus();
+}
+function closeEv(){$("evForm").hidden=true;editEv=null}
+
+function renderCal(){
+ var x=X[cur],y=calV.getFullYear(),m=calV.getMonth(),now=d0(new Date());
+ $("calT").textContent=MON[m]+" "+(y+543);
+ var first={};
+ x.vac.slice().sort(function(a,b){return a.d-b.d}).forEach(function(v){var d=new Date(v.d);var k=d.getFullYear()+"-"+d.getMonth()+"-"+d.getDate();if(!first[k])first[k]=v});
+ var g=$("calG");g.innerHTML="";
+ var f=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate();
+ for(var i=0;i<f;i++){var e=mk("div",null,"cc blank");g.appendChild(e)}
+ for(var d=1;d<=days;d++)(function(d){
+  var k=y+"-"+m+"-"+d,ev=first[k],isT=y==now.getFullYear()&&m==now.getMonth()&&d==now.getDate();
+  var c=mk("button",d,"cc"+(ev?" v":"")+(isT?" t":""));c.type="button";
+  c.setAttribute("aria-label",d+" "+MON[m]+(ev?" มีนัด: "+ev.n:"")+" — แตะเพื่อเพิ่มนัด");
+  if(ev)c.style.setProperty("--k",KCOL[ev.k]||KCOL.oth);
+  c.onclick=function(){openEv(null,new Date(y,m,d))};
+  g.appendChild(c);
+ })(d);
+ var L=$("vacL");L.innerHTML="";
+ if(!x.vac.length){L.appendChild(mk("li","ยังไม่มีนัด กด \"+ เพิ่มนัด\" หรือแตะวันที่ในปฏิทิน","hint"));return}
+ x.vac.slice().sort(function(a,b){return a.d-b.d}).forEach(function(v){
+  var dt=new Date(v.d),diff=Math.round((d0(dt)-now)/864e5),cls,lb;
+  if(diff<0){cls="late";lb="เลยกำหนด "+(-diff)+" วัน"}else if(diff===0){cls="soon";lb="วันนี้"}else if(diff<=30){cls="soon";lb="อีก "+diff+" วัน"}else{cls="ok";lb="อีก "+diff+" วัน"}
+  var li=mk("li",null,"vi"),w=mk("div"),p1=mk("p",v.n),sm=mk("small");
+  var dot=mk("span",null,"kd");dot.style.setProperty("--k",KCOL[v.k]||KCOL.oth);
+  sm.appendChild(dot);sm.appendChild(document.createTextNode((KIND[v.k]||"อื่นๆ")+" · "+dt.getDate()+" "+MON[dt.getMonth()]+" "+(dt.getFullYear()+543)));
+  w.appendChild(p1);w.appendChild(sm);
+  var r=mk("div",null,"vr");r.appendChild(mk("span",lb,"tag "+cls));
+  var eb=mk("button","แก้ไข","lk");eb.type="button";eb.setAttribute("aria-label","แก้ไข "+v.n);eb.onclick=function(){openEv(v.id)};
+  r.appendChild(eb);li.appendChild(w);li.appendChild(r);L.appendChild(li);
+ });
+}
+$("evAdd").onclick=function(){openEv(null,null)};
+$("evCancel").onclick=closeEv;
+$("evDel").onclick=function(){
+ if(!editEv||!confirm("ลบรายการนี้ใช่หรือไม่?"))return;
+ X[cur].vac=X[cur].vac.filter(function(v){return v.id!==editEv});
+ saveX();closeEv();renderCal();
+};
+$("evForm").onsubmit=function(e){
+ e.preventDefault();
+ var t=$("evTitle").value.trim(),d=fromIn($("evDate").value),er=$("evErr");
+ if(!t){er.textContent="กรุณาใส่ชื่อรายการ";er.hidden=false;$("evTitle").focus();return}
+ if(!d){er.textContent="กรุณาเลือกวันที่";er.hidden=false;$("evDate").focus();return}
+ var k=$("evKind").value,x=X[cur];
+ if(editEv){x.vac.forEach(function(v){if(v.id===editEv){v.n=t;v.d=d.getTime();v.k=k}})}
+ else x.vac.push({id:uid(),n:t,d:d.getTime(),k:k});
+ saveX();calV=new Date(d.getFullYear(),d.getMonth(),1);closeEv();renderCal();
+};
+$("calPrev").onclick=function(){calV.setMonth(calV.getMonth()-1);renderCal()};
+$("calNext").onclick=function(){calV.setMonth(calV.getMonth()+1);renderCal()};
+
+/* ---------- GPS ---------- */
+function renderGps(){
+ var pos=gpos||{lat:13.7563,lon:100.5018,real:false},dd=.004;
+ var key=pos.lat+","+pos.lon;
+ if(key!==gKey){gKey=key;
+  $("mapF").src="https://www.openstreetmap.org/export/embed.html?bbox="+[pos.lon-dd,pos.lat-dd,pos.lon+dd,pos.lat+dd].join("%2C")+"&layer=mapnik&marker="+pos.lat+"%2C"+pos.lon;
+  $("gOpen").href="https://www.openstreetmap.org/?mlat="+pos.lat+"&mlon="+pos.lon+"#map=17/"+pos.lat+"/"+pos.lon;
+ }
+ var n=PETS[cur].n;
+ $("gStat").textContent=pos.real?n+" อยู่ที่ตำแหน่งนี้ (ตัวอย่าง)":"ยังไม่ได้ตำแหน่งจริง แสดงกรุงเทพฯ ไปก่อน กด \"อัปเดตตำแหน่ง\"";
+ $("gCo").textContent="พิกัด "+pos.lat.toFixed(5)+", "+pos.lon.toFixed(5)+(pos.t?" · อัปเดต "+pos.t.toLocaleTimeString("th-TH"):"");
+}
+$("gBtn").onclick=function(){
+ if(!navigator.geolocation){$("gStat").textContent="เบราว์เซอร์นี้ไม่รองรับ GPS";return}
+ $("gStat").textContent="กำลังหาตำแหน่ง...";
+ navigator.geolocation.getCurrentPosition(function(r){gpos={lat:r.coords.latitude,lon:r.coords.longitude,real:true,t:new Date()};renderGps()},
+  function(e){gpos=null;renderGps();$("gStat").textContent=e.code===1?"ไม่ได้รับอนุญาตให้ใช้ตำแหน่ง แสดงกรุงเทพฯ แทน":"หาตำแหน่งไม่สำเร็จ แสดงกรุงเทพฯ แทน"},
+  {enableHighAccuracy:true,timeout:10000,maximumAge:30000});
+};
+
+function renderExtras(){
+ if(cur!==lastCur){lastCur=cur;closeHForm();closeEv();$("photoErr").hidden=true}
+ renderProfile();renderCal();renderGps();
+}
+
+/* ---------- รูป: ย่อเป็น 256px ก่อนเก็บ ---------- */
+$("photoBtn").onclick=function(){$("photoIn").click()};
+$("photoIn").onchange=function(e){
+ var f=e.target.files&&e.target.files[0],er=$("photoErr");if(!f)return;
+ if(!/^image\//.test(f.type)){er.textContent="กรุณาเลือกไฟล์รูปภาพ";er.hidden=false;return}
+ var rd=new FileReader();
+ rd.onload=function(){var im=new Image();
+  im.onload=function(){var s=256,k=Math.max(s/im.width,s/im.height),w=im.width*k,h=im.height*k,c=document.createElement("canvas");
+   c.width=c.height=s;c.getContext("2d").drawImage(im,(s-w)/2,(s-h)/2,w,h);
+   X[cur].photo=c.toDataURL("image/jpeg",.8);saveX();er.hidden=true;renderProfile()};
+  im.onerror=function(){er.textContent="เปิดรูปนี้ไม่ได้ ลองรูปอื่น";er.hidden=false};
+  im.src=rd.result};
+ rd.readAsDataURL(f);e.target.value="";
+};
+
+/* ---------- แก้ไขข้อมูลสุขภาพ ---------- */
+function chronicUI(){$("chronicBox").hidden=document.querySelector('input[name=hs]:checked').value!=="chronic"}
+Array.prototype.forEach.call(document.querySelectorAll("input[name=hs]"),function(r){r.onchange=chronicUI});
+$("editBtn").onclick=function(){
+ var x=X[cur];
+ document.querySelector("input[name=hs][value="+x.h+"]").checked=true;
+ $("fCond").value=x.cond;$("fNotes").value=x.notes;chronicUI();
+ $("hForm").hidden=false;$("editBtn").hidden=true;$("fCond").focus();
+};
+$("cancelBtn").onclick=closeHForm;
+$("hForm").onsubmit=function(e){
+ e.preventDefault();var x=X[cur],ch=document.querySelector("input[name=hs]:checked").value==="chronic";
+ x.h=ch?"chronic":"healthy";x.cond=ch?$("fCond").value.trim():"";x.notes=ch?$("fNotes").value.trim():"";
+ saveX();renderProfile();closeHForm();
+};
+
+loadX();
 render();
 </script>
 </body>
