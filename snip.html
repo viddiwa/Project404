@@ -1,0 +1,50 @@
+  <section class="card sec" aria-label="ปฏิทิน">
+    <div class="sech">
+      <h2>ปฏิทินนัดหมาย</h2>
+      <button class="btn pri" id="evAdd" type="button">+ เพิ่มนัด</button>
+    </div>
+
+    <form id="evForm" class="evf" hidden novalidate>
+      <label class="field"><span>รายการ</span><input id="evTitle" type="text" maxlength="60" autocomplete="off" placeholder="เช่น ฉีดวัคซีนพิษสุนัขบ้า, พาไปตรวจเลือด"></label>
+      <div class="two">
+        <label class="field"><span>วันที่</span><input id="evDate" type="date"></label>
+        <label class="field"><span>ประเภท</span>
+          <select id="evKind">
+            <option value="vac">วัคซีน</option>
+            <option value="vet">นัดหมอ</option>
+            <option value="med">ยา / อาหาร</option>
+            <option value="oth">อื่นๆ</option>
+          </select>
+        </label>
+      </div>
+      <p class="note" id="evErr" role="alert" hidden style="color:#ffb4a8;margin:0 0 10px"></p>
+      <div class="row" style="margin-top:0">
+        <button class="btn pri" type="submit">บันทึก</button>
+        <button class="btn" id="evCancel" type="button">ยกเลิก</button>
+        <button class="btn" id="evDel" type="button" hidden style="color:#ffb4a8">ลบ</button>
+      </div>
+    </form>
+
+    <div class="cal-h">
+      <button class="nav-b" id="calPrev" type="button" aria-label="เดือนก่อนหน้า">‹</button>
+      <strong id="calT"></strong>
+      <button class="nav-b" id="calNext" type="button" aria-label="เดือนถัดไป">›</button>
+    </div>
+    <div class="dow" aria-hidden="true"><span>อา</span><span>จ</span><span>อ</span><span>พ</span><span>พฤ</span><span>ศ</span><span>ส</span></div>
+    <div class="cg" id="calG"></div>
+    <p class="hint">แตะวันที่เพื่อเพิ่มนัดในวันนั้น</p>
+    <ul class="vl" id="vacL"></ul>
+    <p class="note">วันที่เริ่มต้นเป็นข้อมูลที่สุ่มขึ้นเพื่อสาธิต แก้ไขหรือลบได้ กรุณาสอบถามสัตวแพทย์เพื่อกำหนดการจริง</p>
+  </section>
+
+  <section class="card sec" aria-label="ตำแหน่ง GPS">
+    <h2>ตำแหน่ง GPS</h2>
+    <div class="map"><iframe id="mapF" title="แผนที่ตำแหน่งสัตว์เลี้ยง" loading="lazy"></iframe></div>
+    <p class="gstat" id="gStat"></p>
+    <p class="gco" id="gCo"></p>
+    <div class="row">
+      <button class="btn pri" id="gBtn" type="button">อัปเดตตำแหน่ง</button>
+      <a class="btn" id="gOpen" href="#" target="_blank" rel="noopener">เปิดใน OpenStreetMap</a>
+    </div>
+    <p class="note">เวอร์ชันสาธิต: ใช้ตำแหน่งของอุปกรณ์นี้แทนตำแหน่งปลอกคอ GPS (ต้องกดอนุญาตการเข้าถึงตำแหน่ง) ถ้ายังไม่ได้อนุญาตจะแสดงกรุงเทพฯ</p>
+  </section>
